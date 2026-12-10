@@ -51,3 +51,9 @@ node tests/naval-input.test.cjs
 ```
 
 `naval-core.js` obsahuje nezávislou simulaci, `naval-game.js` Babylon scénu, UI a vstupy. Podrobnosti ověření jsou v `TESTOVANI.md`.
+
+## Grafická aktualizace (10. prosince 2026)
+
+Nová procedurální voda má pohybující se vlny, sluneční odlesky, mělčiny a příboj. Ostrovy mají výškový terén, skály, jehličnany a stíny. Lodě dostaly zábradlí, průzory, čluny, torpédomety a palubní detaily. Pěna za loděmi a měkké částice kouře a výbuchů nahrazují jednoduché původní efekty. Materiály a textury vznikají lokálně; žádné nové stahované knihovny či obrázky. Statická geometrie se slučuje, na dotykových zařízeních se používá menší mapa stínů.
+
+Grafická vrstva je v `naval-graphics.js`; pravidla boje zůstávají v `naval-core.js`.

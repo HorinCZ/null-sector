@@ -18,3 +18,7 @@ Ověřen start 3D scény, vyplutí, pohyb a výstřely, pauza a mobilní rozlož
 ## Struktura
 
 Bez externích obrazových či zvukových služeb. Herní data se nikam neodesílají. Skóre a preference zvuku používají localStorage. Publikované soubory neobsahují přístupové údaje.
+
+## Grafická aktualizace — 10. prosince 2026
+
+Prošly oba testovací soubory včetně celé kampaně. Integrační test navíc ověřuje, že dvanáct restartů drží stabilní počet 240 objektů scény. V prohlížeči byl ověřen WebGL shader moře, stíny, start bitvy, plavba, děla a torpéda bez chyb konzole. Ověřeno mobilní rozložení 844 × 390; fyzický telefon a jeho snímková frekvence nebyly testovány.
